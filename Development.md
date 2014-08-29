@@ -44,9 +44,9 @@ make-spec.sh
 
 **2. Customise `Kano Burner.spec`**
 
-- Copy everything from [build/include.py](https://github.com/KanoComputing/kano-burners/blob/master/build/include.py) and paste into `Kano Burner.spec` between the `Analysis` and `PYZ` objects.
-
 - Edit the `pathex` field in the `Analysis` object to point at the repo, e.g. `pathex=['/Users/username/Kano/kano-burners']`
+
+- Copy everything from [build/include.py](https://github.com/KanoComputing/kano-burners/blob/master/build/include.py) and paste into `Kano Burner.spec` between the `Analysis` and `PYZ` objects.
 
 Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files#mac-os)
 
