@@ -6,10 +6,24 @@ Kano OS Burner is a cross-platform application for Mac, Linux, and Windows with 
 
 ### Mac OSX
 
+- Download the App from [downloads.kano.me](http://downloads.kano.me/public/burners/kano-burner-osx.zip)
+- Uncompress the archive
+- Only for the first time, right click `Kano Burner` > Open
+
+
 ### Windows
+
+- Download the App from [downloads.kano.me](http://downloads.kano.me/public/burners/kano-burner-win.zip)
+- Uncompress the archive
+- Double click `Kano Burner.exe`
+
 
 ### Linux
 
+- `git clone` the repo
+- install dependencies
+- run with `sudo bin/kano-burner`
+- more info at [development wiki](https://github.com/KanoComputing/kano-burners/wiki/Development#linux)
 
 # How it works
 
