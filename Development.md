@@ -31,9 +31,15 @@ Do not forget to run `kano-burner` with `sudo`!
 
 Using `PyInstaller` and the build scripts in [build/osx](https://github.com/KanoComputing/kano-burners/tree/master/build/osx), the application can be packaged as a single `.app` bundle and will run as a normal Mac app. 
 
-There are 3 easy steps to building:
+There are 4 easy steps to building:
 
-**1. Generate `Kano Burner.spec` file**
+**1. Disable debugger outputs for distribution**
+
+If you're building for distribution, do not forget to turn off debugger outputs in [src/common/utils](https://github.com/KanoComputing/kano-burners/blob/master/src/common/utils.py#L30).
+
+Only keep this setting ON if you're testing the build (highly recommended).
+
+**2. Generate `Kano Burner.spec` file**
 ```
 # Go to build/osx
 cd build/osx
@@ -42,7 +48,7 @@ cd build/osx
 make-spec.sh
 ```
 
-**2. Customise `Kano Burner.spec`**
+**3. Customise `Kano Burner.spec`**
 
 - Edit the `pathex` field in the `Analysis` object to point at the repo, e.g. `pathex=['/Users/username/Kano/kano-burners']`
 
@@ -50,7 +56,7 @@ make-spec.sh
 
 Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files#mac-os)
 
-**3. Run the build script**
+**4. Run the build script**
 ```
 # From build/osx run WITHOUT SUDO!
 # I recommend reading the script beforehand
