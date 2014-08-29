@@ -4,7 +4,7 @@ Mac OS
 ```
 # -*- mode: python -*-
 a = Analysis(['../../bin/kano-burner'],
-             pathex=['/Users/radu/Kano/kano-burners'],
+             pathex=['/Users/username/Kano/kano-burners'],
              hiddenimports=[],
              hookspath=None,
              runtime_hooks=None)
