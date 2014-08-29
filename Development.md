@@ -63,6 +63,8 @@ Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wik
 ./build.sh
 ```
 
+You will now find the application in the folder `Kano Burner` on the Desktop and it will have the Kano SD card icon. You do not need the console executable or the `build` folder. For distribution, put the application in a `.dmg` and upload.
+
 
 
 Linux
@@ -101,10 +103,49 @@ To ensure you receive accurate and reliable hardware results while testing, I re
 
 The project will require you to install a few dependencies before starting to develop. 
 
-- [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)
-- [PyQt4 for Python2.7 x32]()
-- [pywin32 2.1.9]()
-- [futures 2.1.6]()
+- Python2.7 x86
+- PyQt4 for Python2.7 x32
+- pywin32 
+- futures
+
+
+### Building with PyInstaller
+
+Using `PyInstaller` and the build scripts in [build/osx](https://github.com/KanoComputing/kano-burners/tree/master/build/osx), the application can be packaged as a single `.app` bundle and will run as a normal Mac app. 
+
+There are 4 easy steps to building:
+
+**1. Disable debugger outputs for distribution**
+
+If you're building for distribution, do not forget to turn off debugger outputs in [src/common/utils](https://github.com/KanoComputing/kano-burners/blob/master/src/common/utils.py#L30).
+
+Only keep this setting ON if you're testing the build (highly recommended).
+
+**2. Generate `Kano Burner.spec` file**
+```
+# Go to build/osx
+cd build/osx
+
+# Run make-spec.sh
+make-spec.sh
+```
+
+**3. Customise `Kano Burner.spec`**
+
+- Edit the `pathex` field in the `Analysis` object to point at the repo, e.g. `pathex=['/Users/username/Kano/kano-burners']`
+
+- Copy everything from [build/include.py](https://github.com/KanoComputing/kano-burners/blob/master/build/include.py) and paste into `Kano Burner.spec` between the `Analysis` and `PYZ` objects.
+
+Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files#mac-os)
+
+**4. Run the build script**
+```
+# From build/osx run WITHOUT SUDO!
+# I recommend reading the script beforehand
+./build.sh
+```
+
+You will now find the application in the folder `Kano Burner` on the Desktop and it will have the Kano SD card icon. You do not need the console executable or the `build` folder. For distribution, put the application in a `.dmg` and upload.
 
 
 
