@@ -90,7 +90,7 @@ def extra_datas(path):
 
 a.datas += extra_datas(os.path.join(os.getcwd(), '..', '..', 'res'))
 a.datas += extra_datas(os.path.join(os.getcwd(), '..', '..', 'win'))
-a.datas += extra_datas(os.path.join(os.getcwd(), '..', '..', 'DISCLAIMER'))import os
+a.datas += extra_datas(os.path.join(os.getcwd(), '..', '..', 'DISCLAIMER'))
 
 
 pyz = PYZ(a.pure)
