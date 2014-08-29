@@ -48,7 +48,7 @@ make-spec.sh
 
 - Edit the `pathex` field in the `Analysis` object to point at the repo, e.g. `pathex=['/Users/username/Kano/kano-burners']`
 
-Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files)
+Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files#mac-os)
 
 **3. Run the build script**
 ```
