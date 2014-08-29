@@ -133,7 +133,7 @@ make-spec.bat
 
 **3. Customise `Kano Burner.spec`**
 
-- Edit the `pathex` field in the `Analysis` object to point at the repo, e.g. `pathex=['/Users/username/Kano/kano-burners']`
+- Edit the `pathex` field in the `Analysis` object to point at the repo, e.g. `pathex=['C:\\Kano\\kano-burners']`
 
 - Copy everything from [build/include.py](https://github.com/KanoComputing/kano-burners/blob/master/build/include.py) and paste into `Kano Burner.spec` between the `Analysis` and `PYZ` objects.
 
