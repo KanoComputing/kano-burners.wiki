@@ -45,7 +45,7 @@ Only keep this setting ON if you're testing the build (highly recommended).
 cd build/osx
 
 # Run make-spec.sh
-make-spec.sh
+./make-spec.sh
 ```
 
 **3. Customise `Kano Burner.spec`**
@@ -103,15 +103,16 @@ To ensure you receive accurate and reliable hardware results while testing, I re
 
 The project will require you to install a few dependencies before starting to develop. 
 
-- Python2.7 x86
-- PyQt4 for Python2.7 x32
-- pywin32 
-- futures
+- Download from link: [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)
+- Find in link: [PyQt4-4.10.4-gpl-Py2.7-Qt4.8.6-x32.exe](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+- Find in link: [pywin32-219.win32-py2.7.exe](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+- Find in link: [futures-2.1.6.win32-py2.7.exe](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+- Follow these instructions to install [PyInstaller](http://pythonhosted.org/PyInstaller/#installing-in-windows)
 
 
 ### Building with PyInstaller
 
-Using `PyInstaller` and the build scripts in [build/osx](https://github.com/KanoComputing/kano-burners/tree/master/build/osx), the application can be packaged as a single `.app` bundle and will run as a normal Mac app. 
+Using `PyInstaller` and the build scripts in [build/windows](https://github.com/KanoComputing/kano-burners/tree/master/build/windows), the application can be packaged as a single `.exe` bundle and will run as a normal Windows app.
 
 There are 4 easy steps to building:
 
@@ -123,11 +124,11 @@ Only keep this setting ON if you're testing the build (highly recommended).
 
 **2. Generate `Kano Burner.spec` file**
 ```
-# Go to build/osx
-cd build/osx
+# Go to build/windows
+cd build/windows
 
-# Run make-spec.sh
-make-spec.sh
+# Run make-spec.bat
+make-spec.bat
 ```
 
 **3. Customise `Kano Burner.spec`**
@@ -136,16 +137,16 @@ make-spec.sh
 
 - Copy everything from [build/include.py](https://github.com/KanoComputing/kano-burners/blob/master/build/include.py) and paste into `Kano Burner.spec` between the `Analysis` and `PYZ` objects.
 
-Example [OSX Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files#mac-os)
+Example [Windows Kano Burner.spec](https://github.com/KanoComputing/kano-burners/wiki/Example-PyInstaller-spec-files#windows)
 
 **4. Run the build script**
 ```
 # From build/osx run WITHOUT SUDO!
 # I recommend reading the script beforehand
-./build.sh
+build.bat
 ```
 
-You will now find the application in the folder `Kano Burner` on the Desktop and it will have the Kano SD card icon. You do not need the console executable or the `build` folder. For distribution, put the application in a `.dmg` and upload.
+You will now find the application in the folder `Kano Burner` on the Desktop and it will have the Kano SD card icon. You do not need the console executable or the `build` folder. For distribution, put the application in a `.zip` and upload.
 
 
 
