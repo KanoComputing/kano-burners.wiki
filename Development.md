@@ -104,7 +104,7 @@ To ensure you receive accurate and reliable hardware results while testing, I re
 The project will require you to install a few dependencies before starting to develop. 
 
 - Download from link: [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)
-- Download module `PyQt4‑4.10.4‑gpl‑Py2.7‑Qt4.8.6‑x32.ex` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+- Download module `PyQt4‑4.10.4‑gpl‑Py2.7‑Qt4.8.6‑x32.exe` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 - Download module `pywin32‑219.win32‑py2.7.exe` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 - Download module `futures‑2.1.6.win32‑py2.7.exe` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 - Follow these instructions to install [PyInstaller](http://pythonhosted.org/PyInstaller/#installing-in-windows)
