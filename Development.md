@@ -101,10 +101,10 @@ To ensure you receive accurate and reliable hardware results while testing, I re
 
 The project will require you to install a few dependencies before starting to develop. 
 
-- Python2.7 x86
-- PyQt4 for Python2.7 x32
-- pywin32 
-- futures
+- [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)
+- [PyQt4 for Python2.7 x32]()
+- [pywin32 2.1.9]()
+- [futures 2.1.6]()
 
 
 
