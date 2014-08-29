@@ -141,7 +141,6 @@ Example [Windows Kano Burner.spec](https://github.com/KanoComputing/kano-burners
 
 **4. Run the build script**
 ```
-# From build/osx run WITHOUT SUDO!
 # I recommend reading the script beforehand
 build.bat
 ```
