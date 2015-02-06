@@ -103,11 +103,11 @@ To ensure you receive accurate and reliable hardware results while testing, I re
 
 The project will require you to install a few dependencies before starting to develop. 
 
-- Download from link: [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)
-- Download module `PyQt4‑4.10.4‑gpl‑Py2.7‑Qt4.8.6‑x32.exe` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
-- Download module `pywin32‑219.win32‑py2.7.exe` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
-- Download module `futures‑2.1.6.win32‑py2.7.exe` from [Unofficial Python Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
-- Follow these instructions to install [PyInstaller](http://pythonhosted.org/PyInstaller/#installing-in-windows)
+- Download from link: [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi) (do not forget to tick `Add 'python' to path` during installation)
+- Save file [get-pip.py](https://bootstrap.pypa.io/get-pip.py) and run in `cmd` with `python get-pip.py`
+- Add pip to path by running `python C:\Python27\Tools\Scripts\win_add2path.py` and restart `cmd`
+- Install the following modules `pip install pywin32 pyqt pysmartdl`
+- It may be required to run `python C:\Python27\Scripts\pywin32_postinstall.py` in case of import errors when running the burner from source
 
 
 ### Building with PyInstaller
