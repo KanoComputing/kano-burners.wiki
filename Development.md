@@ -106,8 +106,13 @@ The project will require you to install a few dependencies before starting to de
 - Download from link: [Python2.7.8 x32](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi) (do not forget to tick `Add 'python' to path` during installation)
 - Save file [get-pip.py](https://bootstrap.pypa.io/get-pip.py) and run in `cmd` with `python get-pip.py`
 - Add pip to path by running `python C:\Python27\Tools\Scripts\win_add2path.py` and restart `cmd`
-- Install the following modules `pip install pywin32 pyqt pysmartdl`
-- It may be required to run `python C:\Python27\Scripts\pywin32_postinstall.py` in case of import errors when running the burner from source
+- Download the following modules from [Unofficial Windows Binaries for Python Extension Packages
+by Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs):
+ * `pywin32‑219‑cp27‑none‑win32.whl`
+ * `futures‑2.2.0‑py2‑none‑any.whl`
+ * `PyQt4‑4.11.3‑cp27‑none‑win32.whl`
+- Install the downloaded packages with `pip install [path_to_module]`
+- It may be required to run `python C:\Python27\Scripts\pywin32_postinstall.py -install` in case of import errors because of `win32com` when running the burner from source
 
 
 ### Building with PyInstaller
