@@ -112,6 +112,7 @@ by Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs):
  * `futures‑2.2.0‑py2‑none‑any.whl`
  * `PyQt4‑4.11.3‑cp27‑none‑win32.whl`
 - Install the downloaded packages with `pip install [path_to_module]`
+- Finally, install `PyInstaller` with `pip install pyinstaller`
 - It may be required to run `python C:\Python27\Scripts\pywin32_postinstall.py -install` in case of import errors because of `win32com` when running the burner from source
 
 
