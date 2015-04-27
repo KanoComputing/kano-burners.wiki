@@ -119,4 +119,7 @@ You will now find the application in the folder `kano-burner\build\apps\Kano Bur
 
 
 
-# Project details
+# Testing
+
+The environment variable KANO_BURNER_TEST_URL (eg=http://dev.kano.me/temp/burner_test.json)
+can be used to redirect to a server under the control of the tester. On windows this is more  complex as the environment variables aren't passed through the 'sudo' equivalent, so to use this test mode you need to run in an admin she and add 'ASADMIN' to the command line.
