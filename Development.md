@@ -75,6 +75,9 @@ Now simply `git clone` the repo and happy coding!
 
 Do not forget to run `kano-burner` with `sudo`!
 
+Fedora
+======
+Fedora 21 will need the following package installed python-futures.noarch
 
 
 Windows
