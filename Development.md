@@ -40,14 +40,16 @@ There are 2 easy steps to building:
 **2. Run the build script**
 
 ```
-# From build/osx run WITHOUT SUDO!
+# From build run WITHOUT SUDO!
+# Note that this will not work inside am sshfs
 # I recommend reading the script beforehand
 ./build.py
 ```
 
 You will now find the application in the folder 'kano-burner\build\apps\Kano Burner' and it will have the Kano SD card icon. You do not need the console executable or the `build` folder. For distribution, put the application in a `.dmg` and upload.
 
-
+To build a DMG, execute:
+. ./osx/mkdmg.sh
 
 Linux
 =====
